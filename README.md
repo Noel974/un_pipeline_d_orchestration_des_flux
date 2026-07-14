@@ -56,13 +56,15 @@ flowchart TD
 
     A[lire_fichiers_excel]
     B[convertir_en_csv]
-    C[identification_vins]
-    D[dedoublonnage_vins]
-    E[suppression_doublons]
-    F[fusion_systemes]
+    C[dedoublonnage_vins]
+    D[suppression_doublons]
+    E[fusion_systemes]
+    F[identification_vins]
     G[chiffre_affaires]
     H[extraction_vins_prestige]
     I[extraction_vins_ordinaires]
+   
+
 
     A --> B
     B --> C
