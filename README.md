@@ -75,3 +75,53 @@ flowchart TD
     G --> H
     H --> I
 ```
+### Mise en route 
+Pour la mise en route de kestra il faut se connecterr uner fois connecté on tombe sur la dashboard on doit créer un flow 
+
+le flow sera commposé d'un id, namespace, et task d
+dans le task on peux voir plusieur id chaque id sera l'arbre sytématiqe de la structure voici a quoi ressemble une task 
+## Lecture des fichiers sources avec Kestra
+
+Ce workflow Kestra permet de charger les fichiers Excel ERP, Web et Liaison avec Python, puis d'afficher un aperçu des données ainsi que le nombre de lignes de chaque fichier.
+
+```yaml
+id: noel974
+namespace: vin
+
+tasks:
+  - id: lire_fichiers_excel
+    type: io.kestra.plugin.scripts.python.Script
+
+    namespaceFiles:
+      enabled: true
+
+    beforeCommands:
+      - pip install pandas openpyxl
+
+    script: |
+      import pandas as pd
+
+      df_erp = pd.read_excel("Fichier_erp.xlsx")
+      df_web = pd.read_excel("Fichier_web.xlsx")
+      df_liaison = pd.read_excel("fichier_liaison.xlsx")
+
+      print("=== ERP ===")
+      print(df_erp.head())
+      print(f"Nombre de lignes : {len(df_erp)}")
+
+      print("\n=== WEB ===")
+      print(df_web.head())
+      print(f"Nombre de lignes : {len(df_web)}")
+
+      print("\n=== LIAISON ===")
+      print(df_liaison.head())
+      print(f"Nombre de lignes : {len(df_liaison)}")
+```
+Pour la lectures des fichiers excels ou autre fichier il faudrait se rendre dans kestra dans la rubrique namspace 
+<p align="center">
+  <img src="assets/1.png" alt="namespace" width="500">
+</p>
+
+<p align="center">
+  <em>Figure 1 :Namespace.</em>
+</p>
