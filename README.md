@@ -125,3 +125,19 @@ Pour la lectures des fichiers excels ou autre fichier il faudrait se rendre dans
 <p align="center">
   <em>Figure 1 :Namespace.</em>
 </p>
+puis se rentre dans 
+<p align="center">
+  <img src="assets/2.png" alt="namespacefile" width="500">
+</p>
+
+<p align="center">
+  <em>Figure 1 :Namespacefile.</em>
+</p>
+et ajouter 
+<p align="center">
+  <img src="assets/3.png" alt="namespacefile" width="500">
+</p>
+
+<p align="center">
+  <em>Figure 1 :ajouter les éléments besoin pour le projet .</em>
+</p>
